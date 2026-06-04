@@ -1,0 +1,20 @@
+cd sms_spam_detection
+python -m venv env
+env\Scripts\activate
+pip install -r requirements.txt
+python train.py
+
+python -m streamlit run app.py
+
+
+
+
+pip install scikit-learn pandas nltk matplotlib seaborn joblib streamlit
+
+
+deactivate
+rmdir /s env
+python -m venv env
+env\Scripts\activate
+pip install --upgrade pip
+pip install -r requirements.txt
